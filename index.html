@@ -1,0 +1,52 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="style.css">
+  <title>ID Card Generator</title>
+ 
+</head>
+<body>
+
+  <div class="form-container">
+    <h2>ID Card Generator</h2>
+    <input type="text" id="name" placeholder="Enter Name" required>
+    <input type="text" id="id" placeholder="Enter ID Number" required>
+    <input type="text" id="department" placeholder="Enter Department" required>
+    <input type="file" id="photo" accept="image/*">
+    <button onclick="generateCard()">Generate ID Card</button>
+  </div>
+
+  <div class="id-card" id="idCard">
+    <img id="cardPhoto" src="" alt="Profile Photo">
+    <h2 id="cardName"></h2>
+    <p><strong>ID:</strong> <span id="cardId"></span></p>
+    <p><strong>Department:</strong> <span id="cardDepartment"></span></p>
+  </div>
+
+
+<script src="/app.js"></script>
+</body>
+</html>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
